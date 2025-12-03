@@ -1,0 +1,34 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #fff6e9;
+  color: #333;
+}
+
+nav {
+  background: #f59f39;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: #fff;
+  margin-right: 15px;
+  text-decoration: none;
+}
+
+section {
+  padding: 20px;
+}
+
+video {
+  margin: 10px;
+  border-radius: 6px;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background: #f59f39;
+  color: #fff;
+}
